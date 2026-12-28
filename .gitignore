@@ -1,0 +1,21 @@
+# Signing keys, certificates, and app binaries (never commit these)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.bks
+*.der
+*.pem
+*.crt
+*.cer
+*.apk
+*.aab
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
