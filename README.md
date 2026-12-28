@@ -31,8 +31,32 @@ npx skills add AwaisQazii/android-otp-hash-extractor
 
 Example:
 ```bash
+# Antigravity (global)
 git clone https://github.com/AwaisQazii/android-otp-hash-extractor.git ~/.gemini/config/skills/android-sms-hash
+
+# Claude Code (global)
+git clone https://github.com/AwaisQazii/android-otp-hash-extractor.git ~/.claude/skills/android-sms-hash
+
+# Codex (global)
+git clone https://github.com/AwaisQazii/android-otp-hash-extractor.git ~/.agents/skills/android-sms-hash
+
+# Project-local (Antigravity / Codex)
+git clone https://github.com/AwaisQazii/android-otp-hash-extractor.git .agents/skills/android-sms-hash
 ```
+
+## How to Use (With an AI Agent)
+
+1. Download your Play Console certificate (**Play Console → App integrity → App signing → App signing key certificate → Download `deployment_cert.der`**) — or have your `.jks`/`.p12` keystore or `.apk`/`.aab` ready.
+2. Start a chat in your agent and ask naturally, for example:
+   - *"Extract the Android SMS Retriever hash for package `com.example.app` using `deployment_cert.der`."*
+   - *"Get the SMS OTP hash for my debug build `com.example.app.debug`."*
+   - *"Generate the SMS Retriever hash for `com.example.app` from `app-release.apk`."*
+3. Cross-check the printed **Cert SHA-256** fingerprint against Play Console to confirm it matches your app signing key.
+4. Copy the **11-character SMS Hash** into your backend OTP SMS template:
+   ```text
+   <#> Your verification code is: 123456
+   <11-CHAR-HASH>
+   ```
 
 ## Standalone CLI Usage
 
